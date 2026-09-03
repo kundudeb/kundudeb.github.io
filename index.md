@@ -26,7 +26,7 @@ To know more about my research you can look at my [research statement](RS2022_we
 
 ## Publications
 
-33.[On a question in non-equal characteristic Iwasawa theory for elliptic curves](NECV.pdf) (with Antonio Lei) <br/>
+33. [On a question in non-equal characteristic Iwasawa theory for elliptic curves](NECV.pdf) (with Antonio Lei) <br/>
 _accepted (Proc. Roy. Soc. Edinburgh Sect. A)_
 
 32. [Structure of (Fine) Mordell--Weil Groups](https://arxiv.org/abs/2507.20341) (with Rusiru Gambheera) <br/>
