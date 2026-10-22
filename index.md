@@ -37,7 +37,8 @@ _Ramanujan J. (2026) Volume 70, article number 48_ <br/>
 [Journal version](https://link.springer.com/article/10.1007/s11139-026-01428-z)
 
 31. [Iwasawa Theory of Graphs and their duals](https://arxiv.org/abs/2410.11704) (with Katharina Mueller) <br/>
-_accepted (J. Aust. Math. Soc)_ <br/>
+_J. Aust. Math. Soc (2026)  Volume 121, Issue 2, pp. 202-235_ <br/>
+[Journal version](https://www.cambridge.org/core/journals/journal-of-the-australian-mathematical-society/article/iwasawa-theory-of-graphs-and-their-duals/27E4318154EC0C08D051928637D6F54C)
 
 30. [Generalized Mazur's Growth Number Conjecture](KL25_GNC.pdf) (with Antonio Lei) <br/>
 _Bull. Aust. Math. Soc. (2026) Volume 113, Issue 3, pp. 424-439_ <br/>
