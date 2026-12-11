@@ -27,7 +27,8 @@ To know more about my research you can look at my [research statement](RS2022_we
 ## Publications
 
 34. [Beyond Endoscopy via Poisson Summation for GL(2,K)](https://arxiv.org/abs/2404.10139) (with Melissa Emory, Malors Espinosa Lara, and Tian An Wong) <br/>
-_accepted (J. Inst. Math. Jussieu)_
+_accepted (J. Inst. Math. Jussieu)_ <br/>
+[Journal version](https://www.cambridge.org/core/journals/journal-of-the-institute-of-mathematics-of-jussieu/article/beyond-endoscopy-via-poisson-summation-for-mathrmgl2k/92F33809E48C3F482FE66C91B15D64BE)
 
 33. [On a question in non-equal characteristic Iwasawa theory for elliptic curves](NECV.pdf) (with Antonio Lei) <br/>
 _accepted (Proc. Roy. Soc. Edinburgh Sect. A)_
